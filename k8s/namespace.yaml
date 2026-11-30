@@ -1,0 +1,8 @@
+
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: jewellery-store
+  labels:
+    app: jewellery-store
+    environment: dev
